@@ -1,0 +1,6 @@
+Why the ML model was applied only on the smart light system?
+because of two reasons :
+
+1- we want to study the light energy consumption
+2-In CPN Tools, it is essential that the model is fully loaded and properly present in the Monitors section before starting any data collection or writing to a file. Without linking the monitor to an active model, no data can be recorded, and the monitoring process will fail.
+Also, in CPN Tools, a single monitor can typically be assigned to one specific group or part of the model at a time. However, it is possible to create multiple monitors if you need to observe different parts of the model separately.
